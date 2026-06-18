@@ -1,0 +1,88 @@
+body{
+    background:#f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-weight:bold;
+    color:#2c3e50;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+.card-body{
+    padding:25px;
+}
+
+.list-group-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.btn{
+    border-radius:10px;
+}
+
+.presente{
+    color:#198754;
+    font-weight:bold;
+}
+
+.falta{
+    color:#dc3545;
+    font-weight:bold;
+}
+
+.relatorio-card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.badge-presente{
+    background:#198754;
+}
+
+.badge-falta{
+    background:#dc3545;
+}
+
+#mensagem{
+    margin-bottom:20px;
+}
+
+.alert{
+    border-radius:10px;
+}
+
+.lista-presenca{
+    background:white;
+    border-radius:10px;
+    padding:10px;
+    margin-bottom:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,.08);
+}
+
+.nav-tabs .nav-link{
+    color:#333;
+}
+
+.nav-tabs .nav-link.active{
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+    .list-group-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+}
